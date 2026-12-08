@@ -1,6 +1,6 @@
 # Samsung Galaxy J1 Mini LTE (SM-J105F) server
 
-Alpine Linux + Docker on mainline Linux. For the SM-J105F **only**.
+Alpine Linux on mainline Linux. For the SM-J105F **only**.
 
 **Downloads are on the [Releases](https://github.com/Galaxy-J105F-Resources/linux_tarballs/releases) page.**
 
