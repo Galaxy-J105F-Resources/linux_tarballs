@@ -6,7 +6,7 @@ Alpine Linux on mainline Linux. For the SM-J105F **only**.
 
 | File | What it is for |
 |---|---|
-| `j1minilte-server-<version>.zip` | Install or update with TWRP |
+| `j1minilte-server-<version>.zip` | Install with TWRP |
 | `j1minilte-update-<version>.tar` | Update from the running system with `j1-update` |
 | `j1minilte-kernel-source-<version>.tar.gz` | Kernel source of that release |
 | `SHA256SUMS` | Check your download |
